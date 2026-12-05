@@ -1,0 +1,18 @@
+{
+  "medicines": [
+    {
+      "medicine": "Paracetamol",
+      "dosage": "500 mg",
+      "frequency": "Twice daily",
+      "duration": "5 days",
+      "confidence": "high"
+    },
+    {
+      "medicine": "Petrol",
+      "dosage": "500 mg",
+      "frequency": "BD",
+      "duration": "5 days",
+      "confidence": "low"
+    }
+  ]
+}

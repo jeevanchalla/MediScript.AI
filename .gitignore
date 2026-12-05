@@ -1,0 +1,38 @@
+# --- Secrets: NEVER commit these ---
+.env
+.streamlit/secrets.toml
+
+# --- Python environments and caches ---
+.venv/
+venv/
+env/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# --- Runtime / generated files ---
+# Created by the app on first run - contains patient data
+prescription_history.db
+*.db
+*.log
+# Prescription image datasets and training outputs may contain health data
+Dataset/
+Doctors Handwritten Prescription BD dataset/
+data_extra/
+detector_data/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# NOTE: crnn_checkpoint.pth (25 MB) and detector/medicine_box.pt (6 MB) are
+# deliberately NOT ignored - the app needs them to run. If you push to GitHub
+# and want a lighter repo, move them to Git LFS:  git lfs track "*.pth" "*.pt"
+
+# Professional network database (contains personal data - never commit)
+mediscript_network.db
+*.db-journal

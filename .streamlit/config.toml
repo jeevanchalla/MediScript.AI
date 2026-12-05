@@ -1,0 +1,15 @@
+# Light, high-contrast base theme. The detailed design tokens live in ui/theme.py.
+[theme]
+base = "light"
+primaryColor = "#174B35"
+backgroundColor = "#F5F7F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17211D"
+font = "sans serif"
+
+[server]
+# Uploaded prescription images are limited in size and never written to disk by default.
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
